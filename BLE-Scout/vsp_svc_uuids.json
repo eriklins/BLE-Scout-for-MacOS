@@ -1,0 +1,22 @@
+[
+    { "name": "Laird Connectivity VSP Service", "uuid": "569a1101-b87f-490c-92cb-11ba5ea5167c", "func": "" },
+    { "name": "Laird Vsp Rx", "uuid": "569a2001-b87f-490c-92cb-11ba5ea5167c", "func": "RX" },
+    { "name": "Laird Vsp Tx", "uuid": "569a2000-b87f-490c-92cb-11ba5ea5167c", "func": "TX" },
+    { "name": "Laird Vsp ModemIn", "uuid": "569a2003-b87f-490c-92cb-11ba5ea5167c", "func": "RTS" },
+    { "name": "Laird Vsp ModemOut", "uuid": "569a2002-b87f-490c-92cb-11ba5ea5167c", "func": "CTS" },
+    { "name": "Nordic UART Service (NUS)", "uuid": "6e400001-b5a3-f393-e0a9-e50e24dcca9e", "func": "" },
+    { "name": "NUS Rx", "uuid": "6e400002-b5a3-f393-e0a9-e50e24dcca9e", "func": "RX" },
+    { "name": "NUS Tx", "uuid": "6e400003-b5a3-f393-e0a9-e50e24dcca9e", "func": "TX" },
+    { "name": "u-connectXpress BLE Serial Port Service", "uuid": "2456e1b9-26e2-8f83-e744-f34f01e9d701", "func": "" },
+    { "name": "Serial Port FIFO / Rx", "uuid": "2456e1b9-26e2-8f83-e744-f34f01e9d703", "func": "RX" },
+    { "name": "Serial Port Credit / Tx", "uuid": "2456e1b9-26e2-8f83-e744-f34f01e9d704", "func": "TX" },
+    { "name": "Microchip UART Service", "uuid": "49535343-fe7d-4ae5-8fa9-9fafd205e455", "func": "" },
+    { "name": "UART Rx", "uuid": "49535343-8841-43f4-a8d4-ecbe34729bb3", "func": "RX" },
+    { "name": "UART Tx", "uuid": "49535343-1e4d-4bd9-ba61-23c647249616", "func": "TX" },
+    { "name": "Ebyte BLE UART Service", "uuid": "0000fff0-0000-1000-8000-00805f9b34fb", "func": "" },
+    { "name": "RX", "uuid": "0000fff1-0000-1000-8000-00805f9b34fb", "func": "RX" },
+    { "name": "TX", "uuid": "0000fff2-0000-1000-8000-00805f9b34fb", "func": "TX" },
+    { "name": "Erik VSP Testing", "uuid": "f5251000-5b28-45f6-b8c8-d5e5229d2273", "func": "" },
+    { "name": "TX", "uuid": "f5251006-5b28-45f6-b8c8-d5e5229d2273", "func": "TX" },
+    { "name": "RX", "uuid": "f5251005-5b28-45f6-b8c8-d5e5229d2273", "func": "RX" }
+]
